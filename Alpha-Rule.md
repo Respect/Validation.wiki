@@ -30,7 +30,7 @@ var_dump($result); //bool(true)
 ```
 Whitespace Treatment
 --------------------
-By default, Alpha accept whitespace (spaces, line breaks and tabs). You can combine Alpha with the **noWhitespace** rule to check for strings with no whitespace:
+By default, Alpha accept whitespace (spaces, line breaks and tabs). You can combine Alpha with the [[NoWhitespace Rule]] to check for strings with no whitespace:
 ```php
 <?php
 use Respect\Validation\Validator as v;
