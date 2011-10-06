@@ -20,4 +20,5 @@ Installation
 
 **Work in progress, needs better installation instructions**
 
+---------------------------------------------------------------------------------------------------
 Please check our [full documentation](https://github.com/Respect/Validation/wiki) for more samples!
