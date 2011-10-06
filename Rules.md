@@ -25,7 +25,7 @@ String
 [[Alpha Rule]]      
 [[Equals Rule]]    
 [[EndsWith Rule]]  
-[[In Rule]] 
+[[In Rule]]    
 [[Length Rule]]    
 [[NotEmpty Rule]]  
 [[NoWhitespace Rule]]  
