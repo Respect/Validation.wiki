@@ -15,37 +15,9 @@ Here are some more awesome one-liners:
 * A valid gmail:
   `v::email()->endsWith('@gmail.com');`
 
-Reuse
------
-Each validator is reusable. Let's say you want to validate a lot of twitter screen names:
+Installation
+------------
 
-```php
-<?php
-
-$screenNameValidator = v::alnum('_')->noWhitespace()->length(1,15);
-$result1 = $screenNameValidator->validate('alganet'); //bool(true)
-$result2 = $screenNameValidator->validate('gaigalas.net'); //bool(false)
-$result3 = $screenNameValidator->validate('github_php'); //bool(true)
-```
-
-Compose
--------
-
-Each small cell of validation is reusable. You can create new validators from existing ones:
-
-```php
-<?php
-
-$arrayOfScreenNamesValidator = v::each($screenNameValidator);
-$arrayOfScreenNamesValidator->validate(array('alganet', 'respect', 'github_php')); //bool(true)
-$arrayOfScreenNamesValidator->validate(array('gaigalas.net', 'respect')); //bool(false)
-```
-
-```php
-<?php
-$myTwitter = array('screen_name' => 'alganet', 'location' => 'Brazil');
-$arrayWithScreenNameValidator = v::key('screen_name', $screenNameValidator);
-$arrayWithScreenNameValidator->validate($myTwitter); //bool(true)
-```
+**Work in progress, needs better installation instructions**
 
 Please check our [full documentation](https://github.com/Respect/Validation/wiki) for more samples!
