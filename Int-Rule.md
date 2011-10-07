@@ -1,4 +1,5 @@
-Check if is a integer numbers
+Check integer numbers.
+
 ## Basic Usage
 ```php
 <?php
