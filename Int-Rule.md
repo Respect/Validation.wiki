@@ -1,4 +1,4 @@
-Check integer numbers.
+Check integer numbers like product quantities or counter numbers.
 
 ## Basic Usage
 ```php
