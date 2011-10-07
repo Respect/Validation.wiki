@@ -1,4 +1,4 @@
-Check if string does not contain white space, includes linefeed (\n), horizontal tab (\t), carriage return (\r).
+Check if string does not contain white space, includes linefeed (\n), horizontal tab (\t), carriage return (\r). Generally used with rules such as [[Alnum Rule]], [[Digits Rule]] and [[Alpha Rule]].
 
 Basic Usage
 -----------
