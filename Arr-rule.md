@@ -1,4 +1,4 @@
-Checks if the input is an array (or something that behaves like one).
+Checks if the input is an array (or something that behaves like one). Particularly useful in combination with other rules like [[Length Rule]] and [[Each Rule]] to check a bunch of items at once.
 
 Basic Usage
 -----------
