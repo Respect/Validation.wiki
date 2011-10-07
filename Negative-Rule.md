@@ -1,4 +1,5 @@
-Check if the number is negative
+Check negative numbers.
+
 ## Basic Usage
 ```php
 <?php
