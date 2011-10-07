@@ -15,17 +15,9 @@ var_dump($result); //bool(true)
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::alnum()->validate('admin_user');
+$result = v::alnum()->validate('#admin_user');
 var_dump($result); //bool(false)
 ```
-```php
-<?php
-use Respect\Validation\Validator as v;
-
-$result = v::alpha()->validate('#admin_user');
-var_dump($result); //bool(false)
-```
-
 Adding Custom Valid Characters
 ------------------------------
 
