@@ -1,6 +1,7 @@
-Checks if is a array
+Checks if the input is an array (or something that behaves like one).
 
-## Basic Usage
+Basic Usage
+-----------
 ```php
 <?php
 use Respect\Validation\Validator as v;
