@@ -1,4 +1,5 @@
-Check if the number is positive
+Check positive numbers.
+
 ## Basic Usage
 ```php
 <?php
@@ -18,7 +19,7 @@ var_dump($result); //bool(false)
 <?php
 use Respect\Validation\Validator as v;
 
-$result =  v::positive()->validate(a);
+$result =  v::positive()->validate('a');
 var_dump($result); //bool(false)
 ```
 
