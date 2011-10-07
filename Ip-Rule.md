@@ -1,5 +1,7 @@
-Check if is a IP number
-# Basic Usage
+Check for valid IP addresses.
+
+Basic Usage
+-----------
 ```php
 <?php
 use Respect\Validation\Validator as v;
@@ -14,9 +16,20 @@ use Respect\Validation\Validator as v;
 $result = v::ip()->validate('127.0.1');
 var_dump($result); //bool(false)
 ```
+Additional Configuration
+------------------------
+This validator allows configuring. It uses the same rules as the [PHP filter](http://php.net/manual/en/filter.filters.validate.php).
 
+```php
+<?php
+use Respect\Validation\Validator as v;
 
-## [[Validation Messages]]
+$result = v::ip(FILTER_FLAG_NO_PRIV_RANGE)->validate('127.0.0.1');
+var_dump($result); //bool(false)
+```
+
+[[Validation Messages]]
+-----------------------
 
 ### Default
 
