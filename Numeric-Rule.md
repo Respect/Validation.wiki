@@ -1,4 +1,4 @@
-Check numeric values (integers, floats, etc.)
+Check numeric values (integers, floats, etc.). This is probably used in combination with other rules.
 
 Basic Usage
 -----------
