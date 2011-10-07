@@ -1,5 +1,7 @@
 Check the lenght of string, arrays or everything countable
-***
+
+Basic Usage
+-----------
 
 ```php
 <?php
@@ -13,21 +15,7 @@ var_dump($result); //bool(true)
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::length(1, 15)->validate('Respect Validator');
-var_dump($result); //bool(false)
-```
-```php
-<?php
-use Respect\Validation\Validator as v;
-
-$result = v::length(3, 20)->validate('Hi!');
-var_dump($result); //bool(true)
-```
-```php
-<?php
-use Respect\Validation\Validator as v;
-
-$result = v::length(5, 20)->validate('Hi!');
+$result = v::length(1, 5)->validate('Respect Validator');
 var_dump($result); //bool(false)
 ```
 ```php
@@ -37,25 +25,26 @@ use Respect\Validation\Validator as v;
 $result = v::length(5, 10)->validate(array(1, 2, 3, 4, 5));
 var_dump($result); //bool(true)
 ```
-## Validating per type
-It's important not using this rule alone, check per type, like the exemples bellow:
+Validating per type
+-------------------
+This rule is far more useful if you combine it with type-checking rules like the [[Arr Rule]] or [[String Rule]].
 ```php
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::arr()->length(5, 10)->validate(array(1, 2, 3, 4, 5)); //validates array using Arr Rule
+$result = v::arr()->length(5, 10)->validate(array(1, 2, 3, 4, 5));
 var_dump($result); //bool(true)
 ```
-
 ```php
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::string()->length(5, 10)->validate('Respect Validator'); //Validates string using String Rule
+$result = v::string()->length(5, 10)->validate('Respect Validator');
 var_dump($result); //bool(true)
 ```
 
-## [[Validation Messages]]
+[[Validation Messages]]
+-----------------------
 
 ### Default
 
