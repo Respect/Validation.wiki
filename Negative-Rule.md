@@ -19,7 +19,7 @@ var_dump($result); //bool(false)
 <?php
 use Respect\Validation\Validator as v;
 
-$result =  v::negative()->validate(a);
+$result =  v::negative()->validate('a');
 var_dump($result); //bool(false)
 ```
 
