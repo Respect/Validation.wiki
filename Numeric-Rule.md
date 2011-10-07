@@ -1,5 +1,4 @@
-Check numeric values of all kinds
-***
+Check numeric values (integers, floats, etc.)
 
 ```php
 <?php
@@ -19,7 +18,7 @@ var_dump($result); //bool(true)
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::numeric()->validate(123 456);
+$result = v::numeric()->validate('123 456');
 var_dump($result); //bool(false)
 ```
 ```php
