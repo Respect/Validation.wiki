@@ -1,4 +1,4 @@
-Check the lenght of string, arrays or everything countable
+Check the length of string, arrays or everything countable.
 
 Basic Usage
 -----------
@@ -57,7 +57,3 @@ var_dump($result); //bool(true)
  * `{{name}} must not have a length between {{minValue}} and {{maxValue}}`
  * `{{name}} must not have a length greater than {{minValue}}`
  * `{{name}} must not have a length lower than {{maxValue}}`
-
-        
-        
-        
