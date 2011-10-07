@@ -1,5 +1,8 @@
 Check numeric values (integers, floats, etc.)
 
+Basic Usage
+-----------
+
 ```php
 <?php
 use Respect\Validation\Validator as v;
@@ -37,7 +40,8 @@ $result = v::numeric()->validate(1.56e-5);
 var_dump($result); //bool(true)
 ```
 
-## [[Validation Messages]]
+[[Validation Messages]]
+-----------------------
 
 ### Default
 
