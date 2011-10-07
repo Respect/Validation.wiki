@@ -15,6 +15,13 @@ use Respect\Validation\Validator as v;
 $result = v::int()->validate(123.456);
 var_dump($result); //bool(false)
 ```
+```php
+<?php
+use Respect\Validation\Validator as v;
+
+$result = v::int()->validate('some string');
+var_dump($result); //bool(false)
+```
 
 ## [[Validation Messages]]
 
