@@ -1,10 +1,9 @@
 All validation rules by categories.
 
-Numeric, Boolean and Date
--------------------------
+Numeric
+----------------
 [[Between Rule]]  
 [[Bool Rule]]  
-[[Date Rule]]  
 [[Digits Rule]]    
 [[Equals Rule]]   
 [[Even Rule]]   
@@ -18,6 +17,12 @@ Numeric, Boolean and Date
 [[Multiple Rule]]  
 [[Numeric Rule]]  
 [[Positive Rule]]   
+
+Date
+----
+[[Date Rule]]  
+[[MinimumAge Rule]]  
+[[Between Rule]]  
 
 String
 ------
