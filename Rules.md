@@ -23,6 +23,7 @@ Date
 [[Date Rule]]  
 [[MinimumAge Rule]]  
 [[Between Rule]]  
+[[Equals Rule]]   
 
 String
 ------
@@ -39,9 +40,11 @@ String
 [[StartWith Rule]]  
 [[String Rule]]  
 
-Array and Objects
+Arrays and Objects
 -----------------
+[[Attribute Rule]]   
 [[Arr Rule]]   
+[[NotEmpty Rule]]  
 [[Each Rule]]   
 [[Equals Rule]]   
 [[EndsWith Rule]]  
