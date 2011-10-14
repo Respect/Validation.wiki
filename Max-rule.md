@@ -1,4 +1,4 @@
-Check if the value is greater than the value set. Probably used in combination with the [[Numeric Rule]].
+Check if the value is greater than the value set.
 
 Basic Usage
 -----------
