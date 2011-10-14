@@ -1,4 +1,4 @@
-Check if the value is less than the value set. Probably used in combination with the [[Numeric Rule]].
+Check if the value is less than the value set.
 
 Basic Usage
 -----------
@@ -18,6 +18,25 @@ use Respect\Validation\Validator as v;
 $result = v::min(3)->validate(5);
 var_dump($result); //bool(false)
 
+```
+
+Combinations
+-------------------
+This rule is far more useful if you combine it with [[Numeric Rule]].
+```php
+<?php
+use Respect\Validation\Validator as v;
+
+$result = v::numeric()->min(10)->validate(5);
+var_dump($result); //bool(true)
+```
+
+```php
+<?php
+use Respect\Validation\Validator as v;
+
+$result = v::numeric()->min(3)->validate('a');
+var_dump($result); //bool(false)
 ```
 
 [[Validation Messages]]
