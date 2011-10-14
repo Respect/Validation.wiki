@@ -1,4 +1,4 @@
-Check if the value is less than the value set.
+Check if the value is lower than the value set.
 
 Basic Usage
 -----------
