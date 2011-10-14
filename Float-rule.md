@@ -5,7 +5,7 @@ Check floating point numbers (also known as "floats", "doubles", or "real number
 <?php
 use Respect\Validation\Validator as v;
 
-$result =  v::float()->validate(1.25);
+$result =  v::float()->validate(125);
 var_dump($result); //bool(true)
 ```
 ```php
