@@ -27,7 +27,7 @@ This rule is far more useful if you combine it with [[Numeric Rule]].
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::numeric()->max(3)->validate(5);
+$result = v::numeric()->max(10)->validate(5);
 var_dump($result); //bool(true)
 ```
 
