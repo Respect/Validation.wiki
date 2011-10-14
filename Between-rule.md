@@ -38,7 +38,7 @@ var_dump($result); //bool(true)
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::date()->between(01/10/2011, 10/10/2011)->validate(05/10/2011);
+$result = v::date('d-m-Y')->between('01/10/2011', '10-10-2011')->validate('05-10-2011');
 var_dump($result); //bool(true)
 ```
 ```php
