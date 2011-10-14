@@ -7,7 +7,7 @@ Basic Usage
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::alpha()->validate('11 9999 9999');
+$result = v::digits()->validate('11 9999 9999');
 var_dump($result); //bool(true)
 
 ```
@@ -15,7 +15,7 @@ var_dump($result); //bool(true)
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::alnum()->validate('+55 11 9999 9999');
+$result = v::digits()->validate('+55 11 9999 9999');
 var_dump($result); //bool(false)
 ```
 
@@ -29,20 +29,20 @@ You can add extra chars on this rule construtor.
 use Respect\Validation\Validator as v;
 
 $additionalChars = "+";
-$result = v::alpha($additionalChars)->validate('+55 11 9999 9999');
+$result = v::digits($additionalChars)->validate('+55 11 9999 9999');
 var_dump($result); //bool(true)
 ```
 
 Handling Whitespace
 -------------------
 
-By default, Alpha allows whitespace. You can change that by chaining the [[NoWhitespace Rule]] to the validator.
+By default, Digits allows whitespace. You can change that by chaining the [[NoWhitespace Rule]] to the validator.
 
 ```php
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::alpha()->validate('12 34')->noWhitespace();
+$result = v::digits()->noWhitespace()->validate('12 34');
 var_dump($result); //bool(false)
 ```
 [[Validation Messages]]
