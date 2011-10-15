@@ -7,7 +7,7 @@ Basic Usage
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::endsWith('Validator')->validate('Respect Validator');
+$result = v::endsWith('validator')->validate('Respect Validator');
 var_dump($result); //bool(true)
 ```
 
