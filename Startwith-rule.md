@@ -1,4 +1,4 @@
-checks if the string starts with the characters set (case insensitive).
+Checks if the string starts with the characters set (case insensitive).
 
 Basic Usage
 -----------
@@ -7,7 +7,7 @@ Basic Usage
 <?php
 use Respect\Validation\Validator as v;
 
-$result = v::startsWith('Respect')->validate('Respect Validator');
+$result = v::startsWith('respect')->validate('Respect Validator');
 var_dump($result); //bool(true)
 ```
 
