@@ -1,4 +1,4 @@
-checks if the string starts with the characters set.
+checks if the string starts with the characters set (case insensitive).
 
 Basic Usage
 -----------
