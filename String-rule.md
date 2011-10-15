@@ -11,7 +11,7 @@ $result = v::string()->validate('Respect Validator');
 var_dump($result); //bool(true)
 ```
 
-Validating per type
+Combination
 -------------------
 This rule is far more useful if you combine it with type-checking rules like the [[Length Rule]] or [[NoWhitespace Rule]].
 ```php
