@@ -18,7 +18,7 @@ $result = v::equals('foobar')->validate('barfoo');
 var_dump($result); //bool(false)
 ```
 
-Same type.
+Same type
 -----------
 The 'identical' parameter check if the strings/value are of the same type.
 ```php
