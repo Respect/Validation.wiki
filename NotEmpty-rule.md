@@ -1,4 +1,4 @@
-Check if the value is not empty.
+Checks if the value is not empty.
 
 Basic Usage
 -----------
