@@ -49,3 +49,14 @@ use Respect\Validation\Validator as v;
 $result = v::primeNumber()->validate('13');
 var_dump($result); //bool(true)
 ```
+
+[[Validation Messages]]
+-----------------------
+
+### Default
+
+ * `{{name}} must be a valid prime number`
+
+### Negative (see the [[Not Rule]])
+
+ * `{{name}} must not be a valid prime number`
