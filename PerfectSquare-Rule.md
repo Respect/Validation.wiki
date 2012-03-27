@@ -4,8 +4,8 @@ Basic Usage
 -----------
 
 ```php
-use Respect\Validation\Validator as v;
 <?php
+use Respect\Validation\Validator as v;
 $result = v::perfectSquare()->validate(16);
 var_dump($result); //bool(true)
 ```
@@ -17,7 +17,9 @@ use Respect\Validation\Validator as v;
 $result = v::perfectSquare()->validate('16');
 var_dump($result); //bool(true)
 ```
+
 ```php
+<?php
 use Respect\Validation\Validator as v;
 
 $result = v::perfectSquare()->validate(5);
