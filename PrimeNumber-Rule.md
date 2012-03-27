@@ -1,4 +1,4 @@
-Verify and validate if a number or a numeric character is a prime number.
+Verify and validate if a number or a numeric character is a valid prime number.
 
 Basic Usage
 -----------
