@@ -9,3 +9,43 @@ use Respect\Validation\Validator as v;
 $result = v::primeNumber()->validate(13);
 var_dump($result); //bool(true)
 ```
+
+```php
+<?php
+use Respect\Validation\Validator as v;
+
+$result = v::primeNumber()->validate(15);
+var_dump($result); //bool(false)
+```
+
+```php
+<?php
+use Respect\Validation\Validator as v;
+
+$result = v::primeNumber()->validate('a');
+var_dump($result); //bool(false)
+```
+
+```php
+<?php
+use Respect\Validation\Validator as v;
+
+$result = v::primeNumber()->validate(5);
+var_dump($result); //bool(true)
+```
+
+```php
+<?php
+use Respect\Validation\Validator as v;
+
+$result = v::primeNumber()->validate(-11);
+var_dump($result); //bool(false)
+```
+
+```php
+<?php
+use Respect\Validation\Validator as v;
+
+$result = v::primeNumber()->validate('13');
+var_dump($result); //bool(true)
+```
