@@ -11,7 +11,7 @@ Numeric
 [[Hexa Rule]]   
 [[Int Rule]]  
 [[Odd Rule]]  
-[[PerfectSquare rule]]  
+[[PerfectSquare Rule]]  
 [[PrimeNumber Rule]]  
 [[Negative Rule]]  
 [[Max Rule]]  
