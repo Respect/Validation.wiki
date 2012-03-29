@@ -7,21 +7,21 @@ Basic Usage
 <?php
 use Respect\Validation\Validator as v;
                 
-$result = v::MinimumAge(18)->validate('1990-03-28');
+$result = v::MinimumAge(18, 'Y-m-d')->validate('1990-03-28');
 var_dump($result); //bool(true)
 ```
 ```php
 <?php
 use Respect\Validation\Validator as v;
                 
-$result = v::MinimumAge(18)->validate('28-03-1990');
+$result = v::MinimumAge(18, 'd-m-Y')->validate('28-03-1990');
 var_dump($result); //bool(true)
 ```
 ```php
 <?php
 use Respect\Validation\Validator as v;
                 
-$result = v::MinimumAge(18)->validate('28-03-1995');
+$result = v::MinimumAge(18, 'd-m-Y')->validate('28-03-1995');
 var_dump($result); //bool(false)
 ```
 
