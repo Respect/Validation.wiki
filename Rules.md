@@ -67,7 +67,7 @@ Others
 [[Domain Rule]]  
 [[Email Rule]]    
 [[Ip Rule]]    
-[[OneOf Rule]] 
+[[OneOf Rule]]
 [[Mac Adress Rule]]  
 [[NoneOf Rule]]  
 [[Regex Rule]]    
