@@ -46,7 +46,7 @@ improved rule: you guys are awesome!
 The main new features are related to the exceptions:
 
 - Nested messages are now displayed on a Markdown list format;
-- Does not display parent message then rule has only one child;
+- Does not display parent message if the rule has only one child;
 - Creates method `getMessages()` for nested exceptions
   (`NestedValidationException`);
 - Converts `Array` to string;
