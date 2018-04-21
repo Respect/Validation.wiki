@@ -1,7 +1,7 @@
 The Respect development team announces the immediate availability of
 Respect\Validation 1.1.0.
 
-This version is going to be supported until 2017-08-24.
+This version is going to be supported until 2018-08-24.
 
 This release adds 6 new rules, some improvements and some bug fixes.
 
